@@ -1,6 +1,6 @@
 # Hospital Readmissions Risk Analytics
 
-Analyzed 3,055 US hospitals across 6 conditions using CMS public data to identify which states and conditions drive excess readmission rates — and built a predictive model to flag high-risk hospitals.
+Analyzed 3,055 US hospitals across 6 conditions using CMS public data to identify which states and conditions drive excess readmission rates and built a predictive model to flag high-risk hospitals.
 
 ---
 
