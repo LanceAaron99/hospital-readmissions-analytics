@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Raw data (too large for GitHub)
+data/raw/
+
+# Cleaned data (can be regenerated)
+data/cleaned/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Power BI temp files
+*.pbix.lock
